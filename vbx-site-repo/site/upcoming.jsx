@@ -12,6 +12,11 @@ function Upcoming({ events }) {
     }}>
       <SectionHeader number="01" label="Upcoming" count={`${events.length} dates`} />
 
+      {events.length === 0 && (
+        <div style={{ padding: '24px 0', opacity: 0.7, fontSize: 18 }}>
+          New dates are announced soon. See past shows on the <a href="events.html">events page</a>.
+        </div>
+      )}
       <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
         {events.map((e, i) => (
           <EventRow key={e.id} event={e} index={i + 1}

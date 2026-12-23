@@ -11,6 +11,8 @@ function EventApp() {
   }, [accent]);
 
   const params = new URLSearchParams(window.location.search);
+  // No upcoming shows (or an old link): send visitors to the events overview instead of a blank page.
+  if (!UPCOMING.length) { window.location.replace('events.html'); return null; }
   const slug = params.get('slug') || params.get('id') || UPCOMING[0].slug;
   const e = UPCOMING.find(x => x.slug === slug) || UPCOMING[0];
 
