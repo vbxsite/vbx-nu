@@ -504,199 +504,254 @@ const ARCHIVE = [
 
   // JULY 2021
   { date: '2021-07-11', dateLabel: '11.07.21', day: 'SUN', venue: 'LOFI', city: 'Amsterdam', title: 'People in Love',
-    lineup: ['Sweely', 'Christian AB', 'Ferro', 'Samuel Deep', 'Reiss', 'Doudou MD'] },
+    lineup: ['Sweely', 'Christian AB', 'Ferro', 'Samuel Deep', 'Reiss', 'Doudou MD'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMjE1ZDdjNTVkZmQyZTZlZDZhYTIzMGY2NDI0MmM1MzNkNzVlMWQ0NS5qcGc=', label: 'People in Love — Lofi' } },
 
   // APRIL 2021
   { date: '2021-04-26', dateLabel: '26.04.21', day: 'MON', venue: 'LOFI', city: 'Amsterdam', title: 'VBX & SlapFunk present: People in Love', pick: true,
     blurb: "Swerve the King's Day parades and rave to 16 hours of excellent house, techno and plenty more besides.",
-    lineup: ['CARISTA', 'Chris Stussy', 'Enrico Mantini', 'Children of Valis', 'Ferro', 'Elias Mazian', 'Ingi Visions', 'Leo Pol', 'Pascal Benjamin', 'Sanja', 'Reiss', 'Traumer', 'Voigtmann', 'John Dimas'] },
+    lineup: ['CARISTA', 'Chris Stussy', 'Enrico Mantini', 'Children of Valis', 'Ferro', 'Elias Mazian', 'Ingi Visions', 'Leo Pol', 'Pascal Benjamin', 'Sanja', 'Reiss', 'Traumer', 'Voigtmann', 'John Dimas'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTJkYjc5MWQ0OWJmMDE4YTkxN2YxOTAxZmM0OTdkOWU4YjdhNDVkNC5qcGc=', label: 'VBX & SlapFunk present: People in Love — Lofi' } },
 
   // FEBRUARY 2020
   { date: '2020-02-15', dateLabel: '15.02.20', day: 'SAT', venue: "A'DAM TOREN", city: 'Amsterdam', title: 'VBX Afterhours — The Loft', pick: true,
     blurb: "VBX is back in town with another afterhours session in the Loft. Ferro's organic and percussive sound will provide the perfect early morning soundtrack, joined by Christian AB and Joren Edwards.",
-    lineup: ['Ferro', 'Christian AB', 'Joren Edwards'] },
+    lineup: ['Ferro', 'Christian AB', 'Joren Edwards'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTQ3ZTU2MTNhYjZkNGIxMDY4NTA4YzIzODQ3ZWM3N2ExNmM5MDRiZS5qcGc=', label: 'VBX Afterhours — The Loft — A\'Dam Toren' } },
   { date: '2020-02-14', dateLabel: '14.02.20', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX — Shelter', pick: true,
     blurb: 'A Romanian master is in the building.',
-    lineup: ['Raresh', 'Reiss'] },
+    lineup: ['Raresh', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjhhM2ZjZTZmYjU2N2JjNTVlNThkZmZlNDAzNTgzZGM0YjNjNGNkOC5qcGc=', label: 'VBX — Shelter — Shelter' } },
 
   // JANUARY 2020
   { date: '2020-01-01', dateLabel: '01.01.20', day: 'WED', venue: 'LOFI', city: 'Amsterdam', title: 'SlapFunk & VBX present: New Years Day',
-    lineup: ['Sanja', 'Frank Haag', 'Ferro', 'Sweely', 'Ingi Visions', 'Voigtmann', 'Reiss', 'William Caycedo', 'Sòlas'] },
+    lineup: ['Sanja', 'Frank Haag', 'Ferro', 'Sweely', 'Ingi Visions', 'Voigtmann', 'Reiss', 'William Caycedo', 'Sòlas'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjlkNTdjY2FhNTIxNTJkODg0NmE0NmMzYzhiZjBjNWE1NmM3ZTUyMi5qcGc=', label: 'SlapFunk & VBX present: New Years Day — Lofi' } },
 
   // DECEMBER 2019
   { date: '2019-12-01', dateLabel: '01.12.19', day: 'SUN', venue: 'VERONICASCHIP', city: 'Amsterdam', title: 'VBX Afterhours — Veronicaschip',
-    lineup: ['Bill Patrick', 'Reiss'] },
+    lineup: ['Bill Patrick', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYjM5ZTY3YWJjZmQ3ZDE4MWRjMzY0ODk5NjAwNWZkZjM1YWU2MTNjZi5qcGc=', label: 'VBX Afterhours — Veronicaschip — Veronicaschip' } },
 
   // NOVEMBER 2019
   { date: '2019-11-30', dateLabel: '30.11.19', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX — Shelter', pick: true,
     blurb: 'VBX keeps it hot for their upcoming event at Shelter — bringing tINI, Ferro and KRN to the basement.',
-    lineup: ['tINI', 'Ferro', 'KRN'] },
+    lineup: ['tINI', 'Ferro', 'KRN'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTMwNjYyOGIxZDE4OTg3NTNkZDQ3YzQwOTQzYmM3ZDc2MzY5OWY0My5qcGc=', label: 'VBX — Shelter — Shelter' } },
 
   // OCTOBER 2019 — ADE
   { date: '2019-10-20', dateLabel: '20.10.19', day: 'SUN', venue: 'VERONICASCHIP', city: 'Amsterdam', title: 'VBX — ADE Afterhours Veronicaschip', soldOut: true,
-    lineup: ['Hamish & Toby', 'Makcim', 'Raphael Carrau', 'Reiss'] },
+    lineup: ['Hamish & Toby', 'Makcim', 'Raphael Carrau', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYWI0Mzk3ZjA0Njg2ZDJlNjk4NWU4NDNiOGFkZmEzOWMxODQ2ZTFjMC5qcGc=', label: 'VBX — ADE Afterhours Veronicaschip — Veronicaschip' } },
   { date: '2019-10-19', dateLabel: '19.10.19', day: 'SAT', venue: 'LOFI', city: 'Amsterdam', title: 'VBX x Sunrise — ADE', soldOut: true,
-    lineup: ['Arapu', 'Cap', 'Gescu', 'Herodot', 'Joren Edwards', 'Rhadoo', 'Spokenn', 'Ferro', 'Reiss'] },
-  { date: '2019-10-19', dateLabel: '19.10.19', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX — ADE Afterhours Bret', soldOut: true, lineup: [] },
+    lineup: ['Arapu', 'Cap', 'Gescu', 'Herodot', 'Joren Edwards', 'Rhadoo', 'Spokenn', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTNkNTZkY2I3ZDdiYzlkYzdmNzI1ZDYwM2RjZDUzMzNjOGNkN2NmNC5qcGc=', label: 'VBX x Sunrise — ADE — Lofi' } },
+  { date: '2019-10-19', dateLabel: '19.10.19', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX — ADE Afterhours Bret', soldOut: true, lineup: [],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMjdjZTk0ZjJkODk1NTMxYTZkMzY4NzI4MGFlZDhhYzYyMWMxMTNjNS5qcGc=', label: 'VBX — ADE Afterhours Bret — Bret' } },
   { date: '2019-10-18', dateLabel: '18.10.19', day: 'FRI', venue: 'WAREHOUSE ELEMENTENSTRAAT', city: 'Amsterdam', title: 'Ricardo Villalobos X FRRC X VBX', soldOut: true,
-    lineup: ['Edward', 'Craig Richards', 'Sonja Moonear', 'Ricardo Villalobos', 'Raresh', 'Steve Rachmad', 'Voigtmann', 'Reiss', 'Ferro', 'Francesco Del Garda'] },
+    lineup: ['Edward', 'Craig Richards', 'Sonja Moonear', 'Ricardo Villalobos', 'Raresh', 'Steve Rachmad', 'Voigtmann', 'Reiss', 'Ferro', 'Francesco Del Garda'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMWUxZTc4MWMyOWU4ZjQ2NzNlOWRmNjg0NTMxN2Y0N2Q4YWVmOGNlYS5qcGc=', label: 'Ricardo Villalobos X FRRC X VBX — Warehouse Elementenstraat' } },
   { date: '2019-10-17', dateLabel: '17.10.19', day: 'THU', venue: 'BRET', city: 'Amsterdam', title: 'VBX — ADE Bret', soldOut: true, pick: true,
     blurb: 'VBX kicks off ADE with Nicolas Lutz, Frank Haag, Robin Ordell and DJ Masda — all known for their wide-ranging and flawless track selections.',
-    lineup: ['Nicolas Lutz', 'DJ Masda', 'Robin Ordell', 'Frank Haag'] },
+    lineup: ['Nicolas Lutz', 'DJ Masda', 'Robin Ordell', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWVjMGI5ZjU5N2ExMDIzYjkxMjBiNWM3MTA3MTVhYjE1YTlhZjM2My5qcGc=', label: 'VBX — ADE Bret — Bret' } },
 
   // SEPTEMBER 2019
   { date: '2019-09-25', dateLabel: '25.09.19', day: 'WED', venue: 'IBIZA UNDERGROUND', city: 'Ibiza', title: 'Game Over presents VBX',
-    lineup: ['Ferro', 'Reiss', 'Voigtmann', 'Adam Chappell', 'Jamie Mannion'] },
+    lineup: ['Ferro', 'Reiss', 'Voigtmann', 'Adam Chappell', 'Jamie Mannion'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZjRiNDVkODI2MDI0OGU4ODE2MjQ1NmNmNmU1NzFhOTJhZmM0NDZjYS5qcGc=', label: 'Game Over presents VBX — Ibiza Underground' } },
 
   // AUGUST 2019
   { date: '2019-08-04', dateLabel: '04.08.19', day: 'SUN', venue: 'BRET', city: 'Amsterdam', title: 'VBX — A day at the Terrace', pick: true,
     blurb: "Don't miss Youandewan, one of the UK's most underrated house and techno selectors.",
-    lineup: ['Cap', 'Spokenn', 'Ferro', 'Reiss', 'Youandewan'] },
+    lineup: ['Cap', 'Spokenn', 'Ferro', 'Reiss', 'Youandewan'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vODZjZjZhZTg1MTdlYmJiODc1OWMwMzJiOTFlYjQ4MDMxMjE0OGI0NS5qcGc=', label: 'VBX — A day at the Terrace — Bret' } },
   { date: '2019-08-03', dateLabel: '03.08.19', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX — Bret — A Long Summer Night & Day',
-    lineup: ['Zendid', 'Makcim', 'just Pete', 'Herra', 'Cap', 'Youandewan', 'Spokenn', 'Ferro', 'Reiss'] },
+    lineup: ['Zendid', 'Makcim', 'just Pete', 'Herra', 'Cap', 'Youandewan', 'Spokenn', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTczMWE3MWVkOGRiODVkNWJjMTFmYzY3MGMyMDQ3ZWJiMjJjYjY0YS5qcGc=', label: 'VBX — Bret — A Long Summer Night & Day — Bret' } },
 
   // JULY 2019
   { date: '2019-07-21', dateLabel: '21.07.19', day: 'SUN', venue: 'ZT HOTEL', city: 'Barcelona', title: 'VBX — Barcelona', pick: true,
     blurb: 'Few DJs compliment the sunshine better than Dyed Soundorom.',
-    lineup: ['Dyed Soundorom', 'Ion Ludwig', 'Ferro', 'Voigtmann', 'Reiss', 'Rick Maia'] },
+    lineup: ['Dyed Soundorom', 'Ion Ludwig', 'Ferro', 'Voigtmann', 'Reiss', 'Rick Maia'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMjNkNjg2MjNhYjU4YTM2ZTk5YWVkYjMzMTE4NmU2MDIwYjNmZjFlZS5qcGc=', label: 'VBX — Barcelona — Zt Hotel' } },
 
   // JUNE 2019
   { date: '2019-06-16', dateLabel: '16.06.19', day: 'SUN', venue: 'SINT-PAULUSINSTITUUT', city: 'Brussels', title: 'LifeSnacks Open Air 02',
-    lineup: ['Héctor Oaks', 'Zaltan', 'mad miran', 'Bjeor', 'Bafana', 'Ferro', 'Voigtmann', 'Reiss', 'Makcim', 'Karla Böhm'] },
+    lineup: ['Héctor Oaks', 'Zaltan', 'mad miran', 'Bjeor', 'Bafana', 'Ferro', 'Voigtmann', 'Reiss', 'Makcim', 'Karla Böhm'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYzAwN2U4ZmEyZDYzYWJkZWJmNGFjMGMzZWJlMjdmOTM3NjY4YmE5ZS5qcGc=', label: 'LifeSnacks Open Air 02 — Sint-Paulusinstituut' } },
   { date: '2019-06-07', dateLabel: '07.06.19', day: 'FRI', venue: 'BOSTON MANOR PARK', city: 'London', title: 'Junction 2 Festival 2019', pick: true,
     blurb: "Whatever corner of electronic music you're into, there's something for you at this year's Junction 2 Festival.",
-    lineup: ['Bicep', 'Daphni', 'Ricardo Villalobos', 'Craig Richards', 'DJ Koze', 'Hunee', 'CARISTA', 'Peach', 'Ben UFO', 'Call Super', 'Shanti Celeste', 'Maceo Plex', 'Tale Of Us', 'Amelie Lens', 'Sonja Moonear', 'Nicolas Lutz', 'Voigtmann', 'Ferro'] },
+    lineup: ['Bicep', 'Daphni', 'Ricardo Villalobos', 'Craig Richards', 'DJ Koze', 'Hunee', 'CARISTA', 'Peach', 'Ben UFO', 'Call Super', 'Shanti Celeste', 'Maceo Plex', 'Tale Of Us', 'Amelie Lens', 'Sonja Moonear', 'Nicolas Lutz', 'Voigtmann', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjI1OWVlNTkzMmFmZGQ4ZjE4NzE5OTEwZTg4YjRmMzRiMTZjZDU1Yy5qcGc=', label: 'Junction 2 Festival 2019 — Boston Manor Park' } },
 
   // MAY 2019
   { date: '2019-05-25', dateLabel: '25.05.19', day: 'SAT', venue: 'PARADIGM', city: 'Netherlands', title: 'Planet Paradigm 2019', soldOut: true,
-    lineup: ['Zip', 'Z@p', 'SHLTR', 'Sandrien', 'Rhadoo', 'Reiss', 'Pangaea', 'Neel', 'Mirella Kroes', 'Mino Abadier', 'Lucy', 'Leo Pol', 'Ion Ludwig', 'Ferro', 'Enrico Mantini', 'Carlos Valdes'] },
+    lineup: ['Zip', 'Z@p', 'SHLTR', 'Sandrien', 'Rhadoo', 'Reiss', 'Pangaea', 'Neel', 'Mirella Kroes', 'Mino Abadier', 'Lucy', 'Leo Pol', 'Ion Ludwig', 'Ferro', 'Enrico Mantini', 'Carlos Valdes'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTBkODU5ZGNjMWEyMzgxMTY2ZmYyNDRjNTVmYmY0MDZkZjc1MzFhZi5qcGc=', label: 'Planet Paradigm 2019 — Paradigm' } },
 
   // APRIL 2019
-  { date: '2019-04-28', dateLabel: '28.04.19', day: 'SUN', venue: 'VERONICASCHIP', city: 'Amsterdam', title: 'VBX Kingsday Afterhours', lineup: [] },
+  { date: '2019-04-28', dateLabel: '28.04.19', day: 'SUN', venue: 'VERONICASCHIP', city: 'Amsterdam', title: 'VBX Kingsday Afterhours', lineup: [],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZDA0MjJmOGE4ZmNkYWUxNTk5Nzg1NjQ2NWJkM2ZiOWMyYWZjZTE3OS5qcGc=', label: 'VBX Kingsday Afterhours — Veronicaschip' } },
   { date: '2019-04-27', dateLabel: '27.04.19', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX Kingsday', pick: true,
     blurb: 'Celebrate your favourite Dutch holiday dancing to one of the quirkiest DJs out there: Margaret Dygas.',
-    lineup: ['Margaret Dygas', 'Edward', 'Reiss'] },
+    lineup: ['Margaret Dygas', 'Edward', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMDRlZTlmZDExOGZlZjNjNDNmZDRiZTQ5N2MwYjNhMzZlZWE4MmY5OC5qcGc=', label: 'VBX Kingsday — Shelter' } },
 
   // FEBRUARY 2019
   { date: '2019-02-15', dateLabel: '15.02.19', day: 'FRI', venue: 'WAREHOUSE ELEMENTENSTRAAT', city: 'Amsterdam', title: 'VBX with RPR Soundsystem', pick: true,
     blurb: 'The VBX minimal house and techno train never seems to stop. The crew drops another bold lineup with Romanian headliners RPR Soundsystem and brothers in arms Spokenn.',
-    lineup: ['RPR Soundsystem', 'Raresh', 'Petre Inspirescu', 'Rhadoo', 'Spokenn', 'Ferro', 'Reiss', 'Benny Rodrigues', 'Ingi Visions', 'Julian Alexander', 'Gene On Earth'] },
+    lineup: ['RPR Soundsystem', 'Raresh', 'Petre Inspirescu', 'Rhadoo', 'Spokenn', 'Ferro', 'Reiss', 'Benny Rodrigues', 'Ingi Visions', 'Julian Alexander', 'Gene On Earth'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTYzZTc4YzIyZTkzNDUyYzI1NGFlMGU3OGY0YWM1YmE0ZmZlZjVkNi5qcGc=', label: 'VBX with RPR Soundsystem — Warehouse Elementenstraat' } },
 
   // JANUARY 2019
   { date: '2019-01-26', dateLabel: '26.01.19', day: 'SAT', venue: "A'DAM TOREN", city: 'Amsterdam', title: 'VBX Afterhours',
-    lineup: ['Voigtmann', 'Makcim', 'Reiss'] },
+    lineup: ['Voigtmann', 'Makcim', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOGMwMzQ4YmMyNjllOTQxYjM4MmQ2YjhhMjlhMWExZjIzOWZjYTAyOC5qcGc=', label: 'VBX Afterhours — A\'Dam Toren' } },
   { date: '2019-01-25', dateLabel: '25.01.19', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX with Ricardo Villalobos',
-    lineup: ['Ricardo Villalobos', 'Ferro'] },
+    lineup: ['Ricardo Villalobos', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vODczMzQ5YWY0MzZkZTM2ZDFkN2E1MmExNGU2OWE5Y2JhYzFlZWY1NC5qcGc=', label: 'VBX with Ricardo Villalobos — Shelter' } },
 
   // DECEMBER 2018
   { date: '2018-12-08', dateLabel: '08.12.18', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: "VBX 6YR Afterhours — \"What..?\"",
-    lineup: ['John Dimas', 'Giuliano Lomonte', 'Reiss'] },
+    lineup: ['John Dimas', 'Giuliano Lomonte', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZGUyY2FkYjNmY2M0NTQ0ODc1ZGE3ZjVjNzk5ZTZhN2EyNTc5ZDNhNS5qcGc=', label: 'VBX 6YR Afterhours — "What..?" — Bret' } },
   { date: '2018-12-07', dateLabel: '07.12.18', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX 6YR', pick: true,
     blurb: 'The VBX collective — which has had an immensely successful year — celebrates its sixth anniversary with Sonja Moonear, DJ Masda and resident Ferro.',
-    lineup: ['Sonja Moonear', 'DJ Masda', 'Ferro'] },
+    lineup: ['Sonja Moonear', 'DJ Masda', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTFlYmVmMjExY2QxZTAyMjhmMzkwMjllYzVjODA3YTlmNWIxMWY0ZS5qcGc=', label: 'VBX 6YR — Shelter' } },
 
   // OCTOBER 2018 — ADE
   { date: '2018-10-20', dateLabel: '20.10.18', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'Shelter; VBX ADE', soldOut: true,
-    lineup: ['Praslesh', 'Raresh', 'Praslea', 'Fumiya Tanaka', 'Francesco Del Garda', 'Ferro'] },
+    lineup: ['Praslesh', 'Raresh', 'Praslea', 'Fumiya Tanaka', 'Francesco Del Garda', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMDY0YWQyYWM2M2JlNWJlM2ZlOGZjYjc2NmVhZjM3MjQ1Yzc3MjcyMi5qcGc=', label: 'Shelter; VBX ADE — Shelter' } },
   { date: '2018-10-20', dateLabel: '20.10.18', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX ADE Afterhours', soldOut: true,
-    lineup: ['Dyed Soundorom', 'Voigtmann', 'Max Vaahs', 'Makcim', 'Reiss'] },
+    lineup: ['Dyed Soundorom', 'Voigtmann', 'Max Vaahs', 'Makcim', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWRkNDIxMTU3MmQzZTJkNzg2ZjAyMDMyOTNjZTdlNzdmOWUyNzFhYy5qcGc=', label: 'VBX ADE Afterhours — Bret' } },
   { date: '2018-10-19', dateLabel: '19.10.18', day: 'FRI', venue: 'WAREHOUSE ELEMENTENSTRAAT', city: 'Amsterdam', title: 'VBX x FRRC ADE', soldOut: true, pick: true,
     blurb: "VBX and Ricardo's FRRC lock arms for a very special edition during ADE at the industrial Warehouse Elementenstraat.",
-    lineup: ['Ricardo Villalobos', 'Seth Troxler', 'Zip', 'Sonja Moonear', 'Steve Rachmad', 'Nicolas Lutz', 'Spokenn', 'Ferro', 'Reiss'] },
+    lineup: ['Ricardo Villalobos', 'Seth Troxler', 'Zip', 'Sonja Moonear', 'Steve Rachmad', 'Nicolas Lutz', 'Spokenn', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2VlYWY1Mjg3NWUwZTcyZGNmMmE0MmZjNDIyZTY4MzUwOTI0MzI3Ny5qcGc=', label: 'VBX x FRRC ADE — Warehouse Elementenstraat' } },
   { date: '2018-10-18', dateLabel: '18.10.18', day: 'THU', venue: 'BRET', city: 'Amsterdam', title: 'VBX x tINI and the gang ADE', soldOut: true,
-    lineup: ['tINI', 'Molly', 'Makcim', 'Pelle (NL)'] },
+    lineup: ['tINI', 'Molly', 'Makcim', 'Pelle (NL)'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNDZmNzJjYjFjOGQ1NjhmNjk0MjIzODI2OWE2M2RiMWM1MjVhNWMyYi5qcGc=', label: 'VBX x tINI and the gang ADE — Bret' } },
 
   // SEPTEMBER 2018
   { date: '2018-09-30', dateLabel: '30.09.18', day: 'SUN', venue: 'IBIZA UNDERGROUND', city: 'Ibiza', title: 'Game Over presents VBX',
-    lineup: ['Shonky', 'Spokenn', 'Ferro', 'Reiss', 'Smythy', 'Jamie Mannion'] },
+    lineup: ['Shonky', 'Spokenn', 'Ferro', 'Reiss', 'Smythy', 'Jamie Mannion'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTk4ZTAxYmNjMDA1MTQ5YmNkMDQ4ZTNiMDViODcwNzI3YzM2MDdjZC5qcGc=', label: 'Game Over presents VBX — Ibiza Underground' } },
   { date: '2018-09-15', dateLabel: '15.09.18', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'Shelter; Rhadoo, Ferro',
-    lineup: ['Rhadoo', 'Ferro'] },
+    lineup: ['Rhadoo', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNGMxMWU5NWViNDQxYThjMTAzYzBhMjI2M2JlOGQxYTJkZDFjNTVmNi5qcGc=', label: 'Shelter; Rhadoo, Ferro — Shelter' } },
 
   // AUGUST 2018
   { date: '2018-08-04', dateLabel: '04.08.18', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX Summerseries with Barac',
-    lineup: ['Barac', 'Reiss', 'Frank Haag', 'Planet JM'] },
+    lineup: ['Barac', 'Reiss', 'Frank Haag', 'Planet JM'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZDliMTdhNGQwMjZlZmU2OWRjNzNjZjY4YWNmNGIwYzRmMDExYmMyYi5qcGc=', label: 'VBX Summerseries with Barac — Bret' } },
 
   // JUNE 2018
   { date: '2018-06-23', dateLabel: '23.06.18', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX Summerseries with Sammy Dee',
-    lineup: ['Sammy Dee', 'Ferro', 'Makcim', 'just Pete'] },
+    lineup: ['Sammy Dee', 'Ferro', 'Makcim', 'just Pete'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMGEwMmY3NTNkNzA2MmI1ZTk0YTIyM2ZjMzQ0MjA3ZTUwMTQ2ZmJjYy5qcGc=', label: 'VBX Summerseries with Sammy Dee — Bret' } },
   { date: '2018-06-02', dateLabel: '02.06.18', day: 'SAT', venue: 'SUGAR UNION', city: 'Netherlands', title: 'Planet Paradigm', soldOut: true, pick: true,
     blurb: 'VBX and Paradigm join forces to offer a high-quality, unconventional music program with Maayan Nidam, Efdemin, Rrose, Kas:st and many more.',
-    lineup: ['Maayan Nidam', 'Francesco Del Garda', 'DJ Masda', 'Makcim', 'Frank Haag', 'Christoffer & Nicholas', 'Efdemin', 'Tama Sumo', 'Joe', 'Philou Louzolo', 'Samuel Deep', 'Jim Lok', 'stranger (NL)', 'Rrose', 'KAS:ST', 'Bleak', 'Serena Butler', 'Ferro', 'Amotik', 'UlsT'] },
+    lineup: ['Maayan Nidam', 'Francesco Del Garda', 'DJ Masda', 'Makcim', 'Frank Haag', 'Christoffer & Nicholas', 'Efdemin', 'Tama Sumo', 'Joe', 'Philou Louzolo', 'Samuel Deep', 'Jim Lok', 'stranger (NL)', 'Rrose', 'KAS:ST', 'Bleak', 'Serena Butler', 'Ferro', 'Amotik', 'UlsT'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMDc2NjlkZTY4M2E5MzE4ZDVlYmE5YzEzODNlZTRjNzNiNDI3NTc4ZS5qcGc=', label: 'Planet Paradigm — Sugar Union' } },
 
   // APRIL 2018
   { date: '2018-04-27', dateLabel: '27.04.18', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX Kingsday Afterparty',
-    lineup: ['Zip', 'Reiss', 'Frank Haag', 'Kristina (UA)'] },
+    lineup: ['Zip', 'Reiss', 'Frank Haag', 'Kristina (UA)'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMjIyMGI5MjVmZDk5ODlmOTY1MWIyMmNlMGQ5YWNhOWVhYWI1N2IwMS5qcGc=', label: 'VBX Kingsday Afterparty — Shelter' } },
   { date: '2018-04-27', dateLabel: '27.04.18', day: 'FRI', venue: 'BRET', city: 'Amsterdam', title: 'VBX Kingsday Outdoor', pick: true,
     blurb: 'The VBX crew brings a killer lineup with tINI, Makcim and Dyed Soundorom, who will go back-to-back with Ferro.',
-    lineup: ['tINI', 'Dyed Soundorom', 'Ferro', 'Makcim'] },
+    lineup: ['tINI', 'Dyed Soundorom', 'Ferro', 'Makcim'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZGYyNGQxYjdlNjIyMzFjNmNjZmYyNGY2MGI2MDVkZjk3NGI3ZDY2Yi5qcGc=', label: 'VBX Kingsday Outdoor — Bret' } },
 
   // MARCH 2018
   { date: '2018-03-24', dateLabel: '24.03.18', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX 5YR',
-    lineup: ['Margaret Dygas', 'Spokenn', 'Ferro', 'Reiss', 'Frank Haag'] },
+    lineup: ['Margaret Dygas', 'Spokenn', 'Ferro', 'Reiss', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMzRjOTk3YmQzNDEyNGNlODE3NWJlY2MxMDhiMmJhMTVmYTMxNzJlNy5qcGc=', label: 'VBX 5YR — Shelter' } },
 
   // JANUARY 2018
   { date: '2018-01-27', dateLabel: '27.01.18', day: 'SAT', venue: "A'DAM TOREN", city: 'Amsterdam', title: 'VBX 5YR Afterhours',
-    lineup: ['Spokenn', 'Ferro', 'Reiss', 'Makcim', 'Giammarco Orsini', 'Julian Alexander'] },
+    lineup: ['Spokenn', 'Ferro', 'Reiss', 'Makcim', 'Giammarco Orsini', 'Julian Alexander'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTkzOGQ2OTY4M2JhNzA1MzNkMmJlYjE3YjQ3YTAzZjAxOTllNTI0My5qcGc=', label: 'VBX 5YR Afterhours — A\'Dam Toren' } },
   { date: '2018-01-26', dateLabel: '26.01.18', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX 5YR', pick: true,
     blurb: 'For the first time in nearly five years, Ricardo Villalobos performs in an intimate Amsterdam club setting.',
-    lineup: ['Ricardo Villalobos', 'Ferro', 'Reiss'] },
+    lineup: ['Ricardo Villalobos', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjhhYmIzZTEwY2Q5MjYwMjE0OWUzYTFlNWUzZjBhMDgzYzVlYjdmMS5qcGc=', label: 'VBX 5YR — Shelter' } },
 
   // DECEMBER 2017
   { date: '2017-12-09', dateLabel: '09.12.17', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX 5 Year Anniversary', soldOut: true, pick: true,
     blurb: 'The VBX crew celebrates its five-year anniversary at Shelter.',
-    lineup: ['Ferro', 'Makcim', 'Frank Haag', 'Reiss'] },
+    lineup: ['Ferro', 'Makcim', 'Frank Haag', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYjRiYmY3YWE0NzVjOTg4MTllYTQ4YjEzZjRmYzg4YzE0NDQzYWZiYi5qcGc=', label: 'VBX 5 Year Anniversary — Shelter' } },
 
   // OCTOBER 2017 — ADE
   { date: '2017-10-21', dateLabel: '21.10.17', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'Shelter; VBX ADE', soldOut: true,
-    lineup: ['Zip', 'Praslesh', 'Raresh', 'Praslea', 'Ferro'] },
+    lineup: ['Zip', 'Praslesh', 'Raresh', 'Praslea', 'Ferro'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWE5ZWZhMWY1YjYyNzg1YzdlNWMwZjk5YmU2MGFmNWE4YmIyZTZmYy5qcGc=', label: 'Shelter; VBX ADE — Shelter' } },
   { date: '2017-10-21', dateLabel: '21.10.17', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX ADE Afterhours', soldOut: true,
-    lineup: ['Vlad Caia', 'Jan Krueger', 'Spokenn', 'Ferro', 'Reiss', 'Makcim', 'Frank Haag'] },
+    lineup: ['Vlad Caia', 'Jan Krueger', 'Spokenn', 'Ferro', 'Reiss', 'Makcim', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNTdhMTZiNzdiNzMwNTQ0MjQ0ZWU3MmJkZWJlYTQyNjU5OTdlZWRjOS5qcGc=', label: 'VBX ADE Afterhours — Bret' } },
   { date: '2017-10-19', dateLabel: '19.10.17', day: 'THU', venue: 'BRET', city: 'Amsterdam', title: 'VBX ADE', soldOut: true,
-    lineup: ['Francesco Del Garda', 'Andrew James Gustav', 'Reiss'] },
+    lineup: ['Francesco Del Garda', 'Andrew James Gustav', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTFiNGZhNWU1YzZkYTJhMTE0ZDQ2NjhhNjNlOGExOGJhYTE3OTJmMS5qcGc=', label: 'VBX ADE — Bret' } },
 
   // SEPTEMBER 2017
   { date: '2017-09-10', dateLabel: '10.09.17', day: 'SUN', venue: 'VILLAGE UNDERGROUND', city: 'London', title: 'Fuse x VBX', pick: true,
     blurb: 'Influential Amsterdam collective VBX partner with Fuse for a party at Village Underground.',
-    lineup: ['Enzo Siragusa', 'Rossko', 'Ferro', 'Makcim'] },
+    lineup: ['Enzo Siragusa', 'Rossko', 'Ferro', 'Makcim'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYmZhMDBjZDQ3ZWU3ZGRhYTY4NWVkNmQ4MTdiYzdlYjMwYjc0NmMzMi5qcGc=', label: 'Fuse x VBX — Village Underground' } },
 
   // AUGUST 2017
   { date: '2017-08-05', dateLabel: '05.08.17', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX Summerseries',
-    lineup: ['Zendid', 'Spokenn', 'Ferro', 'Reiss', 'Makcim'] },
+    lineup: ['Zendid', 'Spokenn', 'Ferro', 'Reiss', 'Makcim'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZjJhYWExMDg4YWVlYzhiNzU1YjU1YzM1YjNjMGQ5ZjhmMWM1MTA2Ny5qcGc=', label: 'VBX Summerseries — Bret' } },
 
   // JULY 2017
   { date: '2017-07-22', dateLabel: '22.07.17', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX Summerseries',
-    lineup: ['Digby', 'Ferro', 'Ingi Visions', 'Samuel Deep', 'Julian Alexander', 'Frank Haag'] },
+    lineup: ['Digby', 'Ferro', 'Ingi Visions', 'Samuel Deep', 'Julian Alexander', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2I5ZTA3NTA2MDY4NGZhM2ZmMTI4OTFmODNiYzY5NWIzOTI0NWM1Ni5qcGc=', label: 'VBX Summerseries — Bret' } },
 
   // JUNE 2017
   { date: '2017-06-24', dateLabel: '24.06.17', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX Summerseries', pick: true,
     blurb: "The first edition of VBX's summer trilogy at BRET will be a marathon, kicking on until midday (at the earliest).",
-    lineup: ['Lamache', 'Makcim', 'Reiss', 'Herra'] },
+    lineup: ['Lamache', 'Makcim', 'Reiss', 'Herra'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vY2FjOTlkNzE5YTA5MTg4Y2JmMDdmYmJlMTQwNmIzNmI1NjJkNjM4Yi5qcGc=', label: 'VBX Summerseries — Bret' } },
 
   // MAY 2017
   { date: '2017-05-19', dateLabel: '19.05.17', day: 'FRI', venue: 'RENATE', city: 'Berlin', title: '510k Feat. VBX',
-    lineup: ['Olga Korol', 'Randall M', 'XIII', 'Mihigh', 'Kid Chriss', 'Ferro', 'Makcim', 'Avos', 'Ian Blevins', 'Sebastian Voigt', 'Michal Zietara'] },
+    lineup: ['Olga Korol', 'Randall M', 'XIII', 'Mihigh', 'Kid Chriss', 'Ferro', 'Makcim', 'Avos', 'Ian Blevins', 'Sebastian Voigt', 'Michal Zietara'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOWUwYTljYWQ3MjEzZjM4N2QzNTZiMGJmMDZjZmJlM2RkNmMxNTMxNC5qcGc=', label: '510k Feat. VBX — Renate' } },
 
   // APRIL 2017
   { date: '2017-04-27', dateLabel: '27.04.17', day: 'THU', venue: 'BRET', city: 'Amsterdam', title: 'VBX Kingsday',
-    lineup: ['DeWalta', 'Spokenn', 'Ferro', 'Frank Haag'] },
+    lineup: ['DeWalta', 'Spokenn', 'Ferro', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYjZlODcxNzc2MWMxNjI1OGRjZWFlZmZmYjk1YTI2Njc1YzY4ZWVjOS5qcGc=', label: 'VBX Kingsday — Bret' } },
 
   // MARCH 2017
   { date: '2017-03-17', dateLabel: '17.03.17', day: 'FRI', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX with tINI + Ferro + Makcim',
-    lineup: ['tINI', 'Ferro', 'Makcim'] },
+    lineup: ['tINI', 'Ferro', 'Makcim'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTAwN2JiY2Y2MWU5ZGJlOWJmNjRiZGVkMzlhYmMyODRmNDc4N2M0Yi5qcGc=', label: 'VBX with tINI + Ferro + Makcim — Shelter' } },
 
   // JANUARY 2017
   { date: '2017-01-29', dateLabel: '29.01.17', day: 'SUN', venue: 'BRET', city: 'Amsterdam', title: 'Slapfunk Afterhours',
-    lineup: ['Ferro', 'Levi Verspeek', 'Makcim', 'Samuel Deep', 'William Caycedo'] },
+    lineup: ['Ferro', 'Levi Verspeek', 'Makcim', 'Samuel Deep', 'William Caycedo'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vODVmN2M5MzU5MGUwZjQzYzgxYTA4YTFlNjdhMTY5Nzk1NDUyMDE2Yi5qcGc=', label: 'Slapfunk Afterhours — Bret' } },
 
   // DECEMBER 2016
   { date: '2016-12-10', dateLabel: '10.12.16', day: 'SAT', venue: 'SHELTER', city: 'Amsterdam', title: 'VBX with Raresh Spokenn',
-    lineup: ['Raresh', 'Spokenn', 'Ferro', 'Reiss'] },
+    lineup: ['Raresh', 'Spokenn', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTVmYzMyODViZTYzNGM1ZjAxOGZmM2IzNDg5MDdjZWI3Mjc1YTRjYi5qcGc=', label: 'VBX with Raresh Spokenn — Shelter' } },
 
   // OCTOBER 2016 — ADE
   { date: '2016-10-22', dateLabel: '22.10.16', day: 'SAT', venue: 'BRET', city: 'Amsterdam', title: 'VBX x Fuse — Afterhours',
-    lineup: ['Archie Hamilton', 'Enzo Siragusa', 'Ferro', 'Makcim', 'Rossko'] },
+    lineup: ['Archie Hamilton', 'Enzo Siragusa', 'Ferro', 'Makcim', 'Rossko'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZDFhZDhlMWYyNTM4MTM1MWM1ZjRjMWMzMWUxZjhkNTBjZjhmMTE3NC5qcGc=', label: 'VBX x Fuse — Afterhours — Bret' } },
   { date: '2016-10-20', dateLabel: '20.10.16', day: 'THU', venue: 'BRET', city: 'Amsterdam', title: 'VBX x Loud-Contact',
-    lineup: ['Treatment', 'Francesco Del Garda', 'Vera', 'Spokenn', 'Ferro', 'Reiss'] },
+    lineup: ['Treatment', 'Francesco Del Garda', 'Vera', 'Spokenn', 'Ferro', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYmZmNTY0ZGI0ZGVlNTc1N2JhYTFlZWZiNjY5NGNiM2FhZjIwNmNkNS5qcGc=', label: 'VBX x Loud-Contact — Bret' } },
 
   // AUGUST 2016
   { date: '2016-08-12', dateLabel: '12.08.16', day: 'FRI', venue: 'PARADIGM', city: 'Netherlands', title: 'Paradigm Festival', soldOut: true,
@@ -704,73 +759,92 @@ const ARCHIVE = [
 
   // MAY 2016
   { date: '2016-05-28', dateLabel: '28.05.16', day: 'SAT', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX at Cruquiusgilde',
-    lineup: ['Spokenn', 'Ferro', 'Ingi Visions', 'Samuel Deep', 'Julian Alexander', 'Herra'] },
+    lineup: ['Spokenn', 'Ferro', 'Ingi Visions', 'Samuel Deep', 'Julian Alexander', 'Herra'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2QwMDg5MTMxNThhZGY0NTRjMGI4NDM4N2M1NDliODRjYWZkOWUxNC5qcGc=', label: 'VBX at Cruquiusgilde — Cruquiusgilde' } },
 
   // FEBRUARY 2016
   { date: '2016-02-28', dateLabel: '28.02.16', day: 'SUN', venue: 'WAREHOUSE ELEMENTENSTRAAT', city: 'Amsterdam', title: 'Hyte x Fuse Carry-On (12hr)',
-    lineup: ['Ricardo Villalobos', 'Apollonia', 'Enzo Siragusa', 'Ion Ludwig', 'Seb Zito', 'Ferro', 'Umho'] },
+    lineup: ['Ricardo Villalobos', 'Apollonia', 'Enzo Siragusa', 'Ion Ludwig', 'Seb Zito', 'Ferro', 'Umho'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjE2ZWEzYTY2MDZmYTU5YmU1MTYzMDkzMzRlZTZiYmI1NTdjZTY4Yi5qcGc=', label: 'Hyte x Fuse Carry-On (12hr) — Warehouse Elementenstraat' } },
 
   // JANUARY 2016
   { date: '2016-01-01', dateLabel: '01.01.16', day: 'FRI', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX — NYD',
-    lineup: ['Molly', 'Makcim', 'Ferro', 'Herra'] },
+    lineup: ['Molly', 'Makcim', 'Ferro', 'Herra'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZWFiNjIyMDVlZDM1ZWZhOTVjOGY3OGFhZTM3OTJkYWIwZTk5M2FmNS5qcGc=', label: 'VBX — NYD — Cruquiusgilde' } },
 
   // DECEMBER 2015
   { date: '2015-12-31', dateLabel: '31.12.15', day: 'THU', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX x Slapfunk — NYE',
-    lineup: ['Times are Ruff', 'Samuel Deep', 'Julian Alexander', 'Reiss'] },
+    lineup: ['Times are Ruff', 'Samuel Deep', 'Julian Alexander', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNjBkNDVhNmIwYjMxNTVhODJmZGNjZWQxN2Q2Mzg0Yjc3YTI4YjY2YS5qcGc=', label: 'VBX x Slapfunk — NYE — Cruquiusgilde' } },
 
   // NOVEMBER 2015
   { date: '2015-11-27', dateLabel: '27.11.15', day: 'FRI', venue: 'CLOSURE', city: 'Amsterdam', title: 'VBX with Tini + Makcim',
-    lineup: ['tINI', 'Makcim'] },
+    lineup: ['tINI', 'Makcim'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYzdhNTdjYmNiNjhkNGFiMzIyMmQxZDMzOTVlNjU2NDRkZGFkMGE4Mi5qcGc=', label: 'VBX with Tini + Makcim — Closure' } },
 
   // OCTOBER 2015 — ADE
   { date: '2015-10-17', dateLabel: '17.10.15', day: 'SAT', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX ADE x What', soldOut: true,
-    lineup: ['Janina', 'Eli Verveine', 'Reiss'] },
+    lineup: ['Janina', 'Eli Verveine', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vY2ViZmRkMzE5YzBkYWUzZWRhMmFmNjJiNDkzYmQ0ZWI1NTA5OWZhOS5qcGc=', label: 'VBX ADE x What — Cruquiusgilde' } },
   { date: '2015-10-16', dateLabel: '16.10.15', day: 'FRI', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX ADE Afterhour', soldOut: true,
-    lineup: ['Carlos Valdes', 'Terje Bakke', 'Avos'] },
+    lineup: ['Carlos Valdes', 'Terje Bakke', 'Avos'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTYzOGQzMGUxOTkxNDQ4MTZjNWIzZjIwYTdjZTMxNmQ5MDBjZTMxZS5qcGc=', label: 'VBX ADE Afterhour — Cruquiusgilde' } },
   { date: '2015-10-15', dateLabel: '15.10.15', day: 'THU', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX ADE x Fuse', soldOut: true,
-    lineup: ['DeWalta', 'Enzo Siragusa', 'Seb Zito', 'Ferro', 'Rossko', 'Archie Hamilton', 'Frank Haag'] },
+    lineup: ['DeWalta', 'Enzo Siragusa', 'Seb Zito', 'Ferro', 'Rossko', 'Archie Hamilton', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vN2RhMWNkYTU1ODdiMzNkMDM0MWRkMWY3NjUxYzVjYjIxNzk4NmQ4Mi5qcGc=', label: 'VBX ADE x Fuse — Cruquiusgilde' } },
 
   // AUGUST 2015
   { date: '2015-08-30', dateLabel: '30.08.15', day: 'SUN', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX 3yrs Anniversary Part 2', soldOut: true,
-    lineup: ['Alex Picone', 'Makcim', 'Ferro', 'Frank Haag'] },
+    lineup: ['Alex Picone', 'Makcim', 'Ferro', 'Frank Haag'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNDE2ZTQ5NTc1YjcwMjljZmQwNTI1ZjlhNzE1YzcwOGU3Y2IzMjJhMy5qcGc=', label: 'VBX 3yrs Anniversary Part 2 — Cruquiusgilde' } },
   { date: '2015-08-29', dateLabel: '29.08.15', day: 'SAT', venue: 'CLOSURE', city: 'Amsterdam', title: 'VBX 3yrs Anniversary Part 1', soldOut: true,
-    lineup: ['Fred P', 'The Mole', 'Tettero'] },
+    lineup: ['Fred P', 'The Mole', 'Tettero'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMjA0NmQ2ODNhOTMxZDM5NDYyNWFiYmNmYThiYTc5YzI0NjUwMGMyNi5qcGc=', label: 'VBX 3yrs Anniversary Part 1 — Closure' } },
 
   // JULY 2015
   { date: '2015-07-26', dateLabel: '26.07.15', day: 'SUN', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX x Summer Series Matinee Part 2',
-    lineup: ['Francesco Del Garda', 'Avos'] },
+    lineup: ['Francesco Del Garda', 'Avos'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNzBmMGI4NzYwZTM3MGI2NDE0ODkwZTczNjQwNDk0ZTc1OWQ3MzBkMC5qcGc=', label: 'VBX x Summer Series Matinee Part 2 — Cruquiusgilde' } },
 
   // JUNE 2015
   { date: '2015-06-28', dateLabel: '28.06.15', day: 'SUN', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: 'VBX x Summer Series Matinee 15hrs',
     lineup: ['Evan Baggs', 'Terje Bakke', 'Reiss', 'Herra', 'Jamie Lie A Kwie'] },
 
   // OCTOBER 2014 — ADE
-  { date: '2014-10-19', dateLabel: '19.10.14', day: 'SUN', venue: 'TOLHUISTUIN', city: 'Amsterdam', title: "ADE ' soldOut: true,14: VBX x Slapfunk x Natives",
+  { date: '2014-10-19', dateLabel: '19.10.14', day: 'SUN', venue: 'TOLHUISTUIN', city: 'Amsterdam', title: "ADE '14: VBX x Slapfunk x Natives", soldOut: true,
     lineup: ['The Mole', 'Mr. Ties', 'Dungeon Meat', 'Djebali', 'Lazare Hoche', 'Beesmunt Soundsystem', 'Samuel Deep', 'Ferro', 'Malin Genie', 'Anil Aras', 'Tettero', 'Larry De Kat', 'Guy Gravier'] },
   { date: '2014-10-18', dateLabel: '18.10.14', day: 'SAT', venue: 'CRUQUIUSGILDE', city: 'Amsterdam', title: '?What?..? at ADE', soldOut: true,
-    lineup: ['Onur Özer', 'DeWalta', 'Reiss'] },
-  { date: '2014-10-16', dateLabel: '16.10.14', day: 'THU', venue: 'SUGAR FACTORY', city: 'Amsterdam', title: "ADE ' soldOut: true,14: VBX x Surefire Agency",
-    lineup: ['Addison Groove', 'Peverelist', 'Livity Sound', 'Appleblim', 'Second Storey'] },
+    lineup: ['Onur Özer', 'DeWalta', 'Reiss'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNmQ0YzIzZDg3NGE2YTY4MWQwMmQ2OTA0YzEwMTYyYzY1MmM4N2NjOC5qcGc=', label: '?What?..? at ADE — Cruquiusgilde' } },
+  { date: '2014-10-16', dateLabel: '16.10.14', day: 'THU', venue: 'SUGAR FACTORY', city: 'Amsterdam', title: "ADE '14: VBX x Surefire Agency", soldOut: true,
+    lineup: ['Addison Groove', 'Peverelist', 'Livity Sound', 'Appleblim', 'Second Storey'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTdmYTYwYmIzYWIzOWQwZDI4MzhlNmVhMjQ2OTNjYmEyMTViZjc0Mi5qcGc=', label: 'ADE \'14: VBX x Surefire Agency — Sugar Factory' } },
 
   // AUGUST 2014
   { date: '2014-08-23', dateLabel: '23.08.14', day: 'SAT', venue: 'CANVAS', city: 'Amsterdam', title: 'VBX — Spectrum',
-    lineup: ['Murat Tepeli', 'Tettero'] },
+    lineup: ['Murat Tepeli', 'Tettero'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vMTIzZGZjMTM3YTZmMGU5Yjk5N2I0MjU3ODMwYWMwMzE1Yjk3YjA1Yi5qcGc=', label: 'VBX — Spectrum — Canvas' } },
 
   // APRIL 2014
   { date: '2014-04-19', dateLabel: '19.04.14', day: 'SAT', venue: 'TOREN', city: 'Amsterdam', title: 'VBX — Spectrum',
-    lineup: ['Boris Werner', 'Homework', 'Awanto 3', 'Maxi Mill', 'Tettero'] },
+    lineup: ['Boris Werner', 'Homework', 'Awanto 3', 'Maxi Mill', 'Tettero'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vOTI2ZjkwZWNkYjMwNTVjZTAxOWU2MzQ4ZmI5OWU3MjU5NzExNjc0My5qcGc=', label: 'VBX — Spectrum — Toren' } },
 
   // MARCH 2014
   { date: '2014-03-22', dateLabel: '22.03.14', day: 'SAT', venue: 'CHICAGO SOCIAL CLUB', city: 'Amsterdam', title: 'VBX — Spectrum with Linkwood',
-    lineup: ['Linkwood', 'Alex Salvador', 'Tettero', 'Samuel Deep', 'Larry De Kat'] },
+    lineup: ['Linkwood', 'Alex Salvador', 'Tettero', 'Samuel Deep', 'Larry De Kat'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vNzFjZjc3YzFjNGJjNjc3ZGRjYjg2Y2YwYzEyYThmZjhhZTA0MDgwYy5qcGc=', label: 'VBX — Spectrum with Linkwood — Chicago Social Club' } },
   { date: '2014-03-08', dateLabel: '08.03.14', day: 'SAT', venue: 'DOKA', city: 'Amsterdam', title: 'VBX — Current with Terje Bakke',
-    lineup: ['Terje Bakke', 'Ferro', 'Avos'] },
+    lineup: ['Terje Bakke', 'Ferro', 'Avos'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vM2MxMDM1N2VkMjVhNDNjMWIzNjQ1YjQ4ZTBjODJmNTg5ZmE0OWE4OS5qcGc=', label: 'VBX — Current with Terje Bakke — Doka' } },
 
   // FEBRUARY 2014
   { date: '2014-02-22', dateLabel: '22.02.14', day: 'SAT', venue: 'CHICAGO SOCIAL CLUB', city: 'Amsterdam', title: 'VBX — Spectrum with FCL',
-    lineup: ['FCL', 'Tettero'] },
+    lineup: ['FCL', 'Tettero'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYTA0OWJkZGZiM2VhZjk1YTEyODQwZDI2OTQ5NDdmMGYxOTYyNzdkNi5qcGc=', label: 'VBX — Spectrum with FCL — Chicago Social Club' } },
   { date: '2014-02-14', dateLabel: '14.02.14', day: 'FRI', venue: 'STUDIO 80', city: 'Amsterdam', title: 'VBX — Workit with Dance Mania',
-    lineup: ['DJ Funk', 'Parris Mitchell', 'Reiss', 'Tettero'] },
+    lineup: ['DJ Funk', 'Parris Mitchell', 'Reiss', 'Tettero'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZDU4YmMxODM4NzVlYWE2MTdlOWJkNGU1N2NjMjE0MzkxMjQ3ODAwNC5qcGc=', label: 'VBX — Workit with Dance Mania — Studio 80' } },
 
   // JANUARY 2014
   { date: '2014-01-25', dateLabel: '25.01.14', day: 'SAT', venue: 'CHICAGO SOCIAL CLUB', city: 'Amsterdam', title: 'Spectrum feat. Alden Tyrell',
@@ -778,7 +852,8 @@ const ARCHIVE = [
 
   // DECEMBER 2013
   { date: '2013-12-28', dateLabel: '28.12.13', day: 'SAT', venue: 'CHICAGO SOCIAL CLUB', city: 'Amsterdam', title: 'Spectrum Feat. Funkineven',
-    lineup: ['FunkinEven', 'Tettero', 'Jeebs'] },
+    lineup: ['FunkinEven', 'Tettero', 'Jeebs'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vZTFhNTgyNTJlMWJkMDMwYjY0MmRjOTdkNWIyNzYxNTc3OWFhMTFmNi5qcGc=', label: 'Spectrum Feat. Funkineven — Chicago Social Club' } },
 
   // NOVEMBER 2013
   { date: '2013-11-28', dateLabel: '28.11.13', day: 'THU', venue: 'PROOST!', city: 'Netherlands', title: 'Zuurstof',
@@ -786,7 +861,8 @@ const ARCHIVE = [
 
   // OCTOBER 2013
   { date: '2013-10-19', dateLabel: '19.10.13', day: 'SAT', venue: 'STUDIO/K', city: 'Amsterdam', title: 'Cartel & VBX ADE Night Festival', soldOut: true,
-    lineup: ['Tyree Cooper', 'Mark E', 'Point G', 'Hold Youth', 'Molly', 'De Sluwe Vos', 'Samuel Deep', 'Makcim', 'Ferro', 'Steven Pieters'] },
+    lineup: ['Tyree Cooper', 'Mark E', 'Point G', 'Hold Youth', 'Molly', 'De Sluwe Vos', 'Samuel Deep', 'Makcim', 'Ferro', 'Steven Pieters'],
+    image: { src: 'https://imgproxy.ra.co/_/quality:66/aHR0cHM6Ly9pbWFnZXMucmEuY28vYjJiM2E1YTdlMjE2NWRjODIzYzM0Mzg5ZGY1ODViN2RkOWRkY2UzNy5qcGc=', label: 'Cartel & VBX ADE Night Festival — Studio/K' } },
 ];
 
 const VENUES = ['BRET', 'SHELTER', 'LOFI', 'TILLATEC', 'ISO', 'SKATECAFE', 'FABRIC', 'UPLOAD', 'PARADIGM', 'SUNNY SIDE', 'UNUM', 'ZT HOTEL · WOLF CLUB', 'THE UPLOAD CLUB', 'GALDERSE MEREN'];
