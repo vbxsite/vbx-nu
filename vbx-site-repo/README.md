@@ -4,7 +4,7 @@ Static site for VBX (Amsterdam electronic music events, booking, curation, recor
 
 ## Hosting
 - Deployed on Netlify (static, no build step). Publish directory: repository root.
-- vbx.nu is served via Readymag, which embeds the Netlify deploy.
+- vbx.nu and www.vbx.nu point directly at the Netlify deploy (DNS at Superspace).
 
 ## Editing
 - Content/events live in `site/data.js`.
